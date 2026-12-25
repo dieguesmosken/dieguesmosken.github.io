@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit Streamer · Ferramentas gratuitas para OBS — Matheus Mosken Diegues</title>
+<meta name="description" content="OverlayKit, TeuzinBetterChat e Recadin: ferramentas gratuitas para transmissões ao vivo no OBS, em português, sem criar conta. Por Matheus Mosken Diegues (teuzin0dev).">
+<meta name="author" content="Matheus Mosken Diegues">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kit Streamer · Ferramentas gratuitas para OBS">
+<meta property="og:description" content="Monte o overlay, mostre o chat da Twitch e receba recados por Pix na live. Grátis, em português e sem criar conta.">
+<meta property="og:image" content="https://www.teuzin.com.br/assets/Img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0716">
+<link rel="icon" href="../assets/Img/teyo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=1">
+<style>
+  .hero .wrap{grid-template-columns:1fr}
+  .vantagens{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .vantagens span{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14px;color:var(--soft);background:rgba(20,13,41,.6)}
+  .card ul.feats{color:var(--muted);font-size:15px;margin:0 0 14px;padding-left:20px}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/Img/teyo-icon.png" alt="">Matheus Mosken Diegues<small>· teuzin0dev</small></a>
+<nav class="menu" id="menu"><a href="../index.html">Início</a><a href="../sobre.html">Sobre</a><a href="../projetos.html">Projetos</a><a href="../programacao.html">Tecnologias</a><a href="../lives.html">Lives</a></nav>
+<a class="btn sm cta" href="../index.html#contato">Contato</a>
+<button class="burger" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Ferramentas para streaming</div>
+<h1>Kit Streamer: ferramentas de live <span>grátis</span>, sem conta</h1>
+<p class="role">Overlay, chat e recado por Pix para o OBS, direto do navegador.</p>
+<p class="lead">Ferramentas públicas e gratuitas que nasceram de necessidades reais de criadores de conteúdo. Feitas em português, para streamer pequeno — inclusive quem faz live vertical no TikTok e no YouTube.</p>
+<div class="vantagens">
+<span>Sem criar conta</span>
+<span>Sem instalar nada</span>
+<span>Seus dados não saem do seu PC</span>
+<span>Horizontal e vertical (9:16)</span>
+<span>Código aberto (MIT)</span>
+</div>
+</div>
+</div></section>
+
+<section id="ferramentas"><div class="wrap">
+<div class="eyebrow">Ferramentas</div>
+<h2 class="sec-title">O que tem no kit</h2>
+<p class="sec-lead">Aplicações web que rodam direto no navegador, com foco em experiência de uso e desempenho em transmissões ao vivo.</p>
+<div class="grid">
+<article class="card">
+<a class="shot" href="../OverlayKit/editor.html"><img src="../assets/Img/projetos/overlaykit-jogo.jpg" alt="Overlay criado no OverlayKit" loading="lazy"></a>
+<div class="body">
+<h3>OverlayKit</h3>
+<p>Editor visual de overlays para lives, com arrastar e soltar e 19 modelos prontos nas orientações horizontal e vertical, em português e inglês. Monte a cena e copie um link para colar como fonte de navegador no OBS.</p>
+<ul class="feats">
+<li>Cenas prontas: jogo + câmera + chat, só conversando, já volto, madrugada, PNGtuber e mais</li>
+<li>5 cenas verticais para TikTok e YouTube</li>
+<li>Baixe o overlay como imagem PNG/JPG ou compartilhe o link</li>
+</ul>
+<ul class="tags"><li>Editor visual</li><li>JavaScript</li><li>CSS</li></ul>
+<div class="acts"><a class="btn sm" href="../OverlayKit/editor.html">Abrir</a><a class="btn sm ghost" href="https://github.com/dieguesmosken/OverlayKit">Código</a></div>
+</div>
+</article>
+<article class="card">
+<a class="shot" href="../TeuzinBetterChat/config-chat.html"><img src="../assets/Img/projetos/chat-demo.jpg" alt="TeuzinBetterChat no OBS" loading="lazy"></a>
+<div class="body">
+<h3>TeuzinBetterChat</h3>
+<p>Chat da Twitch para OBS com emotes 7TV/BTTV/FFZ, filtro de bots e multichat com Kick e YouTube. Sem login e sem servidor: tudo é configurado num painel e vira um link.</p>
+<ul class="feats">
+<li>Emotes da Twitch, 7TV, BTTV e FFZ, com selos oficiais</li>
+<li>Esconde bots e comandos, destaca primeira mensagem</li>
+<li>Funciona dentro do OverlayKit: é só escolher o canal</li>
+</ul>
+<ul class="tags"><li>JavaScript</li><li>API da Twitch</li><li>OBS</li></ul>
+<div class="acts"><a class="btn sm" href="../TeuzinBetterChat/config-chat.html">Abrir</a><a class="btn sm ghost" href="https://github.com/dieguesmosken/TeuzinBetterChat">Código</a></div>
+</div>
+</article>
+<article class="card">
+<a class="shot" href="https://recadin.com.br"><img src="../assets/Img/projetos/recadin-demo.jpg" alt="Recadin: recado por Pix aparecendo na live" loading="lazy"></a>
+<div class="body">
+<h3>Recadin <span class="badge">Beta</span></h3>
+<p>Plataforma serverless em que o público manda um Pix e o recado aparece ao vivo no OBS, lido por voz de IA, com vídeo ou música pedida. O dinheiro cai direto na conta do streamer, com split automático de receita.</p>
+<ul class="feats">
+<li>Pix com recado, voz, vídeo e música, com moderação</li>
+<li>Metas e ranking de apoiadores na tela</li>
+<li>Sem custódia: direto na conta Mercado Pago do streamer</li>
+</ul>
+<ul class="tags"><li>Cloudflare Workers</li><li>Mercado Pago Orders API</li><li>React</li><li>WebSockets</li></ul>
+<div class="acts"><a class="btn sm" href="https://recadin.com.br">Conhecer</a></div>
+</div>
+</article>
+<article class="card">
+<div class="body">
+<h3>vtuber3d <span class="badge">Em breve</span></h3>
+<p>VTuber 3D direto no navegador: carregue seu personagem VRM/GLB e deixe a webcam animar rosto e mãos, com fundo transparente para o OBS.</p>
+<ul class="tags"><li>MediaPipe</li><li>VRM/GLB</li><li>OBS</li></ul>
+<div class="acts"><a class="btn sm ghost" href="https://github.com/dieguesmosken/vtuber3d">Código</a></div>
+</div>
+</article>
+</div>
+</div></section>
+
+<section id="contato"><div class="wrap contact">
+<div>
+<div class="eyebrow">Contato</div>
+<h2 class="sec-title">Vamos conversar</h2>
+<p class="sec-lead" style="margin-bottom:0">Para projetos, integrações ou dúvidas sobre as ferramentas, me chame por qualquer um destes canais.</p>
+</div>
+<div class="links">
+<a href="https://www.linkedin.com/in/dieguesmosken">LinkedIn <span>dieguesmosken</span></a>
+<a href="https://github.com/dieguesmosken">GitHub <span>dieguesmosken</span></a>
+<a href="https://instagram.com/teuzin0dev">Instagram <span>@teuzin0dev</span></a>
+<a href="https://x.com/teuzin0dev">X <span>@teuzin0dev</span></a>
+<a href="https://t.me/TeuzinYTBR">Telegram <span>@TeuzinYTBR</span></a>
+<a href="https://discord.gg/UPSSNs3xTZ">Discord <span>comunidade</span></a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Matheus Mosken Diegues · teuzin0dev</span>
+<nav><a href="https://github.com/dieguesmosken">GitHub</a><a href="https://twitch.tv/teuzin0dev">Twitch</a><a href="../archive/index.html">Arquivo</a><a href="https://teuzin0dev.statuspage.io">Status dos projetos</a></nav>
+</div></footer>
+</body>
+</html>
