@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenSC8 Mixer · Fifine AmpliGame SC8 no Linux — Matheus Mosken Diegues</title>
+<meta name="description" content="OpenSC8 Mixer: mixer open source para a mesa de som Fifine AmpliGame SC8 no Linux. Canais por programa, mix de stream para o OBS e soundboard via PipeWire, sem o FIFINE Genie.">
+<meta name="author" content="Matheus Mosken Diegues">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OpenSC8 Mixer · SC8 no Linux sem o Genie">
+<meta property="og:description" content="Canais por programa, mix de stream para o OBS e soundboard para a Fifine AmpliGame SC8 no Linux, via PipeWire.">
+<meta property="og:image" content="https://www.teuzin.com.br/assets/Img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0716">
+<link rel="icon" href="../assets/Img/teyo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=1">
+<style>
+  .hero .wrap{grid-template-columns:1fr}
+  .vantagens{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .vantagens span{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14px;color:var(--soft);background:rgba(20,13,41,.6)}
+  .card ul.feats{color:var(--muted);font-size:15px;margin:0 0 14px;padding-left:20px}
+  pre.code{background:rgba(20,13,41,.6);border:1px solid var(--line);border-radius:12px;padding:18px;overflow-x:auto;font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/Img/teyo-icon.png" alt="">Matheus Mosken Diegues<small>· teuzin0dev</small></a>
+<nav class="menu" id="menu"><a href="../index.html">Início</a><a href="../sobre.html">Sobre</a><a href="../projetos.html">Projetos</a><a href="../programacao.html">Tecnologias</a><a href="../lives.html">Lives</a></nav>
+<a class="btn sm cta" href="../index.html#contato">Contato</a>
+<button class="burger" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<div class="eyebrow">Projeto open source · Linux · Áudio</div>
+<h1>OpenSC8 Mixer: a SC8 no Linux, <span>sem o Genie</span></h1>
+<p class="role">Mixer para a Fifine AmpliGame SC8 direto no PipeWire.</p>
+<p class="lead">O app oficial da Fifine, o FIFINE Genie, só existe para Windows. No Linux a SC8 vira uma placa de som comum e perde os canais por programa, o mix de stream e os efeitos. O OpenSC8 Mixer recupera essas funções em software livre, com instalação por usuário e sem sudo.</p>
+<div class="vantagens">
+<span>Código aberto (GPL-3.0)</span>
+<span>Sem sudo</span>
+<span>PipeWire</span>
+<span>Em português</span>
+<span>Em desenvolvimento</span>
+</div>
+<div class="acts" style="margin-top:28px"><a class="btn sm" href="https://github.com/dieguesmosken/opensc8-mixer">Ver no GitHub</a><a class="btn sm ghost" href="https://github.com/dieguesmosken/opensc8-mixer/issues">Issues e roteiro</a></div>
+</div>
+</div></section>
+
+<section id="recursos"><div class="wrap">
+<div class="eyebrow">Recursos</div>
+<h2 class="sec-title">O que já funciona</h2>
+<p class="sec-lead">As fases 0 e 1 estão prontas para testes, validadas no Pop!_OS com PipeWire 1.6.8. Ainda não há versão publicada: quem instala agora está testando código em desenvolvimento.</p>
+<div class="grid">
+<article class="card"><div class="body">
+<h3>Canais por programa</h3>
+<p>Jogo, navegador, chat, música, sistema e efeitos em canais virtuais separados, com regras salvas que decidem onde cada programa toca.</p>
+<ul class="tags"><li>PipeWire</li><li>Regras por programa</li></ul>
+</div></article>
+<article class="card"><div class="body">
+<h3>Fone e live separados</h3>
+<p>Cada canal tem dois volumes independentes: o que você ouve no fone e o que vai para a transmissão. O OBS captura a fonte virtual SC8 Stream, com o mix da live e o microfone.</p>
+<ul class="tags"><li>OBS</li><li>SC8 Stream</li></ul>
+</div></article>
+<article class="card"><div class="body">
+<h3>Botão Game/Chat de volta</h3>
+<p>As duas saídas da mesa, SC8 Chat e SC8 Game, ficam visíveis e com o volume certo, então o botão físico da SC8 volta a equilibrar jogo e chat.</p>
+<ul class="tags"><li>SC8 Chat</li><li>SC8 Game</li></ul>
+</div></article>
+<article class="card"><div class="body">
+<h3>Soundboard</h3>
+<p>Toque seus próprios arquivos de áudio no canal Efeitos, no fone e na live, com atalhos no app ou por comando.</p>
+<ul class="tags"><li>Soundboard</li><li>Atalhos</li></ul>
+</div></article>
+</div>
+</div></section>
+
+<section id="roteiro"><div class="wrap">
+<div class="eyebrow">Roteiro</div>
+<h2 class="sec-title">Fases do projeto</h2>
+<div class="grid">
+<article class="card"><div class="body">
+<h3>Fases 0 e 1 <span class="badge">Prontas para testes</span></h3>
+<p>Saídas da SC8 visíveis, canais virtuais por programa, mixes de fone e live, app gráfico e soundboard.</p>
+</div></article>
+<article class="card"><div class="body">
+<h3>Fase 2 <span class="badge">Em revisão</span></h3>
+<p>EQ paramétrico de até 10 pontos no PC: o núcleo está em revisão no GitHub, desligado por padrão e ainda sem interface. Redução de ruído no microfone está planejada.</p>
+<div class="acts"><a class="btn sm ghost" href="https://github.com/dieguesmosken/opensc8-mixer/pull/22">PR do EQ</a></div>
+</div></article>
+<article class="card"><div class="body">
+<h3>Fase 3 <span class="badge">Precisa de capturas</span></h3>
+<p>Funções internas da mesa — presets de EQ, voice changer, surround e luzes. Só serão implementadas a partir de capturas USB reais do FIFINE Genie: nenhum comando inventado é enviado à mesa.</p>
+<div class="acts"><a class="btn sm ghost" href="https://github.com/dieguesmosken/opensc8-mixer/issues/4">Como capturar</a></div>
+</div></article>
+</div>
+</div></section>
+
+<section id="instalacao"><div class="wrap">
+<div class="eyebrow">Instalação</div>
+<h2 class="sec-title">Testar agora</h2>
+<p class="sec-lead">Requer Linux com PipeWire 1.0 ou mais novo e WirePlumber, Python 3.10 ou mais novo com PyGObject e GTK 3, e a chave traseira da SC8 na posição PC. A instalação é só para o seu usuário, sem sudo, e tem desinstalação e rollback.</p>
+<pre class="code">git clone https://github.com/dieguesmosken/opensc8-mixer.git
+cd opensc8-mixer
+./install.sh</pre>
+<p class="sec-lead">No OBS, adicione uma fonte de captura de entrada de áudio e escolha <strong>SC8 Stream</strong>. Detalhes completos no <a href="https://github.com/dieguesmosken/opensc8-mixer/blob/main/docs/uso.md">guia de uso</a>.</p>
+</div></section>
+
+<section id="ajudar"><div class="wrap">
+<div class="eyebrow">Comunidade</div>
+<h2 class="sec-title">Como ajudar</h2>
+<p class="sec-lead">O que mais destrava o projeto hoje são capturas USB do FIFINE Genie no Windows e testes das fases 0 e 1 com a mesa conectada em outras distribuições. O passo a passo está nas issues do repositório.</p>
+<div class="acts"><a class="btn sm" href="https://github.com/dieguesmosken/opensc8-mixer/issues/4">Capturas do Genie</a><a class="btn sm ghost" href="https://github.com/dieguesmosken/opensc8-mixer/issues/13">Testes pendentes</a><a class="btn sm ghost" href="https://github.com/dieguesmosken/opensc8-mixer/blob/main/CONTRIBUTING.md">Como contribuir</a></div>
+</div></section>
+
+<section id="contato"><div class="wrap contact">
+<div>
+<div class="eyebrow">Contato</div>
+<h2 class="sec-title">Vamos conversar</h2>
+<p class="sec-lead" style="margin-bottom:0">Para projetos, integrações ou dúvidas sobre as ferramentas, me chame por qualquer um destes canais.</p>
+</div>
+<div class="links">
+<a href="https://www.linkedin.com/in/dieguesmosken">LinkedIn <span>dieguesmosken</span></a>
+<a href="https://github.com/dieguesmosken">GitHub <span>dieguesmosken</span></a>
+<a href="https://instagram.com/teuzin0dev">Instagram <span>@teuzin0dev</span></a>
+<a href="https://x.com/teuzin0dev">X <span>@teuzin0dev</span></a>
+<a href="https://t.me/TeuzinYTBR">Telegram <span>@TeuzinYTBR</span></a>
+<a href="https://discord.gg/UPSSNs3xTZ">Discord <span>comunidade</span></a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Matheus Mosken Diegues · teuzin0dev</span>
+<nav><a href="https://github.com/dieguesmosken">GitHub</a><a href="https://twitch.tv/teuzin0dev">Twitch</a><a href="../archive/index.html">Arquivo</a><a href="https://teuzin0dev.statuspage.io">Status dos projetos</a></nav>
+</div></footer>
+</body>
+</html>
